@@ -35,6 +35,9 @@ _Project Settings -> Engine -> Custom Depth-Stencil Pass: Enabled with Stencil_
 
 After editing this setting, [remember to restart the engine](https://forums.unrealengine.com/t/custom-stencil-filtering-for-dbuffer-decals/427974/5?u=klian326)!
 
+Now, go to your character's Skeletal Mesh Component and check "RenderCustomDepthPass".
+Set "CustomDepthStencilValue" to 1. ([See this for more information about Stencil](https://youtu.be/PiQ_JLJKi0M))
+
 ![image](https://user-images.githubusercontent.com/48155922/206943690-4257620a-9e3c-448c-ab6b-35b238f9d6ca.png)
 
 ## Trace function
