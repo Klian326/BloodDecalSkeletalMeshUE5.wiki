@@ -39,7 +39,14 @@ After editing this setting, [remember to restart the engine](https://forums.unre
 
 ## Trace function
 
+This is the most simple trace operation you can do to correctly spawn a decal
+
 ![image](https://user-images.githubusercontent.com/48155922/206944032-85df00ba-9c07-42d7-bf11-4cbfebaad023.png)
+
+Using "ApplyPointDamage"
+
+![image](https://user-images.githubusercontent.com/48155922/206944657-35d96995-dcb8-4e69-bec0-c081994dc731.png)
+
 
 ## Results
 
