@@ -5,7 +5,7 @@ Although using decals is not the most realistic nor accurate way to create wound
 
 [Ryan Brucks](https://www.youtube.com/watch?v=Jz050a2OMXE) found a really interesting solution, further improved by [Tom Looman](https://www.tomlooman.com/unreal-engine-render-character-wounds/), but by admission of its own author:
 
-...but still I wasn’t happy about having a unique render target created for character (which can really add up if you’re making a horde shooter for example) and using the costly DrawMaterialToRenderTarget operation on every hit. I measured performance hits of 1.6-4.5ms on my GTX 850M (Notebook), which is huge, especially when it’s not in your control how many might happen in single frame. Remember that this effect is purely a cosmetic gimmick and shouldn’t be a major cost in our rendering budget.
+_...but still I wasn’t happy about having a unique render target created for character (which can really add up if you’re making a horde shooter for example) and using the costly DrawMaterialToRenderTarget operation on every hit. I measured performance hits of 1.6-4.5ms on my GTX 850M (Notebook), which is huge, especially when it’s not in your control how many might happen in single frame. Remember that this effect is purely a cosmetic gimmick and shouldn’t be a major cost in our rendering budget._
 
 ## CustomDepth Pass with Stencil
 
